@@ -5,4 +5,4 @@ edition = "2024"
 
 [dependencies]
 sysinfo = "0.37.2"
-colored = "3.0.0"
+colored = "3.1.1"
